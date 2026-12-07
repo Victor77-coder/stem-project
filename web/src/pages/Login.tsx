@@ -1,7 +1,7 @@
 import { AlertCircle, Mail, Send } from 'lucide-react'
 import { useState } from 'react'
 import { Navigate, useNavigate } from 'react-router-dom'
-import loginIllustration from '../assets/login-illustration.png'
+import logo from '../assets/logo.png'
 import { Button, Modal, PasswordInput, ShieldIcon, TextInput } from '../components/ui'
 import { useStore } from '../data/store'
 import { api } from '../lib/api'
@@ -96,8 +96,8 @@ export default function Login() {
 
   return (
     <div className="flex min-h-screen bg-white">
-      <div className="hidden flex-[1.4] items-center justify-center bg-[#dadada] md:flex">
-        <img src={loginIllustration} alt="" className="w-3/5 max-w-[500px]" />
+      <div className="hidden flex-[1.4] items-center justify-center bg-[#e6f2fb] md:flex">
+        <img src={logo} alt="STEM Project" className="h-auto w-[325px] max-w-[70%] object-contain" />
       </div>
 
       <div className="flex flex-1 items-center justify-center p-8">
